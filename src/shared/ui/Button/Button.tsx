@@ -1,6 +1,4 @@
-'use client'
 import { ButtonHTMLAttributes } from 'react'
-
 export type BtnProps = ButtonHTMLAttributes<HTMLButtonElement>
 
 export function Button(props: BtnProps) {
